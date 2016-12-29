@@ -86,4 +86,4 @@ Damit wird die Sprache "Deutsch (Deutschland)" installiert. Es kann sein, dass m
 
 ## Installation von Part-DB
 
-Ist die Installation der Serverkomponenten erfolgreich abgeschlossen, kann man nun mit der Installation von Part-DB beginnen. Wie das geht, ist [Installation](hier) beschrieben.
+Ist die Installation der Serverkomponenten erfolgreich abgeschlossen, kann man nun mit der Installation von Part-DB beginnen. Wie das geht, ist [hier](Installation) beschrieben.
