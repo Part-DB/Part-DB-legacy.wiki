@@ -26,6 +26,11 @@ Die Part-DB enthält auch Bestandteile von Drittanbietern. Bei Fragen und Proble
   * Bootswatch (Themes): http://bootswatch.com/
   * X3DOM (3D-Viewer): https://www.x3dom.org/
   * FontAwesome (Icon Bibliothek): http://fontawesome.io/
+  * Smarty (Template Engine): http://www.smarty.net/
+  * jQuery Form Plugin: http://jquery.malsup.com/form/
+  * Awesome Bootstrap Checkbox: https://github.com/flatlogic/awesome-bootstrap-checkbox
+  * Fileinput: http://plugins.krajee.com/file-input
+  * Datatables: https://datatables.net/
 
 ## Kosten
 
