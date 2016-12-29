@@ -14,7 +14,7 @@ Der Benutzer muss unbedingt jegliche Rechte an der Datenbank von Part-DB besitze
 
 Die Datenbank und der Benutzer können z.B. über das Webinterface phpMyAdmin, oder in der Konsole angelegt werden (DATENBANKNAME, BENUTZER und PASSWORT entsprechend ersetzen):
 
-```
+```sql
 mysql -u root -p
 CREATE DATABASE `DATENBANKNAME`;
 GRANT ALL ON `DATENBANKNAME`.* TO `BENUTZERNAME`@localhost IDENTIFIED BY 'PASSWORT';
@@ -23,7 +23,7 @@ quit
 
 dann kurz testen, ob der Datenbankzugriff funktioniert:
 
-```
+```bash
 mysql -u BENUTZERNAME -DATENBANKNAME -p
 quit
 ```
@@ -35,7 +35,7 @@ Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des W
 <note important>Den Link zur aktuellsten Version bitte von der [[https://github.com/sandboxgangster/Part-DB/releases|Downloadseite]] holen!
 </note>
 
-```
+```bash
 wget -O part-db.tar.gz https://github.com/sandboxgangster/Part-DB/releases/download/v0.3.1/Part-DB_0.3.1.tar.gz
 sudo tar -xzf part-db.tar.gz -C /var/www
 ```
@@ -59,7 +59,7 @@ Ausserdem sollten alle Dateien dem Besitzer gehören, unter dem Apache läuft (u
 
 All dies erreicht man auf einem Linux/UNIX Server mit folgenden Befehlen:
 
-```
+```bash
 cd /var/www
 sudo chown -R www-data:www-data part-db
 find part-db -type d -print0 | sudo xargs -0 chmod 555
@@ -80,9 +80,9 @@ Bei manchen Hostern kann man jedoch über ein Webinterface des Hosters den Besit
 
 ## Part-DB im Browser aufrufen
 
-Part-DB ist jetzt installiert und kann über die Adresse http://localhost/part-db/ in einem beliebigen Browser aufgerufen werden.
+Part-DB ist jetzt installiert und kann über die Adresse <http://localhost/part-db/> in einem beliebigen Browser aufgerufen werden.
 
-Diese Adresse funktioniert jedoch nur auf dem Server selbst, bei anderen PCs im gleichen Netzwerk muss man "localhost" durch die IP-Adresse des Servers ersetzen, z.B. http://192.168.1.100/part-db/. Statt der IP-Adresse kann man meistens auch der Computername des Servers verwenden, dann lautet die Adresse z.B. http://name-des-servers/part-db/ (hat der Server eine dynamische IP, sollte diese Variante bevorzugt werden).
+Diese Adresse funktioniert jedoch nur auf dem Server selbst, bei anderen PCs im gleichen Netzwerk muss man "localhost" durch die IP-Adresse des Servers ersetzen, z.B. <http://192.168.1.100/part-db/>. Statt der IP-Adresse kann man meistens auch der Computername des Servers verwenden, dann lautet die Adresse z.B. <http://name-des-servers/part-db/> (hat der Server eine dynamische IP, sollte diese Variante bevorzugt werden).
 
 ## Konfiguration von Part-DB
 
@@ -94,7 +94,7 @@ Ist das Update erfolgreich durchgelaufen, ist Part-DB vollständig einsatzbereit
 
 ## Funktion von .htaccess überprüfen
 
-Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann leicht überprüft werden indem man z.B. versucht, die Seite http://localhost/part-db/data/ aufzurufen. Dort muss die Fehlermeldung "403 Forbidden" erscheinen. Für den Fall dass der Verzeichnisschutz nicht funktioniert, gibt es in "data" vorsichtshalber noch eine "index.html", die direkt auf die Startseite von Part-DB umleitet. Dies ersetzt aber keineswegs den Verzeichnisschutz der .htaccess!
+Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann leicht überprüft werden indem man z.B. versucht, die Seite <http://localhost/part-db/data/> aufzurufen. Dort muss die Fehlermeldung "403 Forbidden" erscheinen. Für den Fall dass der Verzeichnisschutz nicht funktioniert, gibt es in "data" vorsichtshalber noch eine "index.html", die direkt auf die Startseite von Part-DB umleitet. Dies ersetzt aber keineswegs den Verzeichnisschutz der .htaccess!
 
 ## Updates
 
