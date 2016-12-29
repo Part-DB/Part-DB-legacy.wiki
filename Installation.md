@@ -1,10 +1,10 @@
-= Installation =
+# Installation
 
 <note>
 Diese Anleitung beschreibt nur die Installation von Part-DB, die Infrastruktur (Apache, PHP, MySQL) wird hier vorausgesetzt. Möchten Sie Ihren eigenen Webserver installieren, müssen Sie zuerst die notwendigen Serverkomponenten installieren. Wie das geht, ist in den [[Anforderungen]] beschrieben.
 </note>
 
-==  Anlegen der Datenbank ===
+##  Anlegen der Datenbank 
 
 Als Erstes muss auf dem MySQL Server eine neue Datenbank für Part-DB angelegt werden. Es empfiehlt sich, auch einen neuen Benutzer anzulegen, der ausschliesslich für Part-DB bestimmt ist. 
 
@@ -14,34 +14,34 @@ Der Benutzer muss unbedingt jegliche Rechte an der Datenbank von Part-DB besitze
 
 Die Datenbank und der Benutzer können z.B. über das Webinterface phpMyAdmin, oder in der Konsole angelegt werden (DATENBANKNAME, BENUTZER und PASSWORT entsprechend ersetzen):
 
-{{{
+```
 mysql -u root -p
 CREATE DATABASE `DATENBANKNAME`;
 GRANT ALL ON `DATENBANKNAME`.* TO `BENUTZERNAME`@localhost IDENTIFIED BY 'PASSWORT';
 quit
-}}}
+```
 
 dann kurz testen, ob der Datenbankzugriff funktioniert:
 
-{{{
+```
 mysql -u BENUTZERNAME -DATENBANKNAME -p
 quit
-}}}
+```
 
-==  Part-DB herunterladen und entpacken ==
+##  Part-DB herunterladen und entpacken ==
 
 Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des Webservers (unter Linux häufig "/var/www/").
 
 <note important>Den Link zur aktuellsten Version bitte von der [[https://github.com/sandboxgangster/Part-DB/releases|Downloadseite]] holen!
 </note>
 
-{{{
+```
 wget -O part-db.tar.gz https://github.com/sandboxgangster/Part-DB/releases/download/v0.3.1/Part-DB_0.3.1.tar.gz
 sudo tar -xzf part-db.tar.gz -C /var/www
-}}}
+```
 
 Hat man keinen direkten Zugriff (z.B. über SSH) auf den Server, muss man die Dateien per FTP auf den Server hochladen. Dazu lädt man das Archiv auf dem persönlichen Computer herunter, entpackt es und kopiert die entpackten Dateien dann per FTP-Client (z.B. FileZilla) auf den Server.
-==  Zugriffsrechte für Verzeichnisse setzen ==
+##  Zugriffsrechte für Verzeichnisse setzen
 
 <note>
 Wenn man Part-DB direkt auf einem Linux/UNIX Server gemäss der Anleitung weiter oben (wget/tar) installiert hat (**nicht** über FTP hochgeladen!), kann dieser Abschnitt übersprungen werden, da im heruntergeladenen Archiv der Besitzer und die Rechte aller Dateien bereits korrekt (gemäss diesem Abschnitt) gesetzt sind. Beim Entpacken mit dem oben erwähnten tar-Befehl werden die Rechte für die entpackten Dateien dann automatisch aus dem Archiv übernommen.
@@ -59,7 +59,7 @@ Ausserdem sollten alle Dateien dem Besitzer gehören, unter dem Apache läuft (u
 
 All dies erreicht man auf einem Linux/UNIX Server mit folgenden Befehlen:
 
-{{{
+```
 cd /var/www
 sudo chown -R www-data:www-data part-db
 find part-db -type d -print0 | sudo xargs -0 chmod 555
@@ -68,7 +68,7 @@ find part-db/data -type d -print0 | sudo xargs -0 chmod 755
 find part-db/data -type f -print0 | sudo xargs -0 chmod 644
 find part-db/documentation/dokuwiki/data -type d -print0 | sudo xargs -0 chmod 755
 find part-db/documentation/dokuwiki/data -type f -print0 | sudo xargs -0 chmod 644
-}}}
+```
 
 Hat man keinen direkten Zugriff auf das Dateisystem des Servers, können die Rechte mit einem FTP-Client gesetzt werden.
 
@@ -78,13 +78,13 @@ Lädt man die Dateien per FTP auf den Server, ist der Besitzer der Dateien häuf
 Bei manchen Hostern kann man jedoch über ein Webinterface des Hosters den Besitzer der (per FTP hochgeladenen) Dateien ändern. Dies ist die bessere/sicherere Variante als die Anpassung der Dateirechte und sollte deshalb bevorzugt werden!
 </note>
 
-== Part-DB im Browser aufrufen ===
+## Part-DB im Browser aufrufen
 
-Part-DB ist jetzt installiert und kann über die Adresse [[http://localhost/part-db/]] in einem beliebigen Browser aufgerufen werden.
+Part-DB ist jetzt installiert und kann über die Adresse http://localhost/part-db/ in einem beliebigen Browser aufgerufen werden.
 
-Diese Adresse funktioniert jedoch nur auf dem Server selbst, bei anderen PCs im gleichen Netzwerk muss man "localhost" durch die IP-Adresse des Servers ersetzen, z.B. [[http://192.168.1.100/part-db/]]. Statt der IP-Adresse kann man meistens auch der Computername des Servers verwenden, dann lautet die Adresse z.B. [[http://name-des-servers/part-db/]] (hat der Server eine dynamische IP, sollte diese Variante bevorzugt werden).
+Diese Adresse funktioniert jedoch nur auf dem Server selbst, bei anderen PCs im gleichen Netzwerk muss man "localhost" durch die IP-Adresse des Servers ersetzen, z.B. http://192.168.1.100/part-db/. Statt der IP-Adresse kann man meistens auch der Computername des Servers verwenden, dann lautet die Adresse z.B. http://name-des-servers/part-db/ (hat der Server eine dynamische IP, sollte diese Variante bevorzugt werden).
 
-== Konfiguration von Part-DB ==
+## Konfiguration von Part-DB
 
 Beim ersten Aufrufen von Part-DB wird automatisch ein Installationsassistent gestartet. Dort müssen Sie u.A. die Angaben für die soeben angelegte Datenbank und dessen Benutzer eingegeben werden. Danach werden Sie darauf hingewiesen, dass die Datenbank aktualisiert werden muss. Mit diesem Update werden dann alle Tabellen in der Datenbank angelegt bzw. aktualisiert, wenn sie schon vorhanden sind.
 
@@ -92,11 +92,11 @@ Schlägt dieses Update fehl, sollten Sie überprüfen ob der angegebene Benutzer
 
 Ist das Update erfolgreich durchgelaufen, ist Part-DB vollständig einsatzbereit!
 
-== Funktion von .htaccess überprüfen ==
+## Funktion von .htaccess überprüfen
 
-Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann leicht überprüft werden indem man z.B. versucht, die Seite [[http://localhost/part-db/data/]] aufzurufen. Dort muss die Fehlermeldung "403 Forbidden" erscheinen. Für den Fall dass der Verzeichnisschutz nicht funktioniert, gibt es in "data" vorsichtshalber noch eine "index.html", die direkt auf die Startseite von Part-DB umleitet. Dies ersetzt aber keineswegs den Verzeichnisschutz der .htaccess!
+Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann leicht überprüft werden indem man z.B. versucht, die Seite http://localhost/part-db/data/ aufzurufen. Dort muss die Fehlermeldung "403 Forbidden" erscheinen. Für den Fall dass der Verzeichnisschutz nicht funktioniert, gibt es in "data" vorsichtshalber noch eine "index.html", die direkt auf die Startseite von Part-DB umleitet. Dies ersetzt aber keineswegs den Verzeichnisschutz der .htaccess!
 
-== Updates ==
+## Updates
 
 Möchte man eine bereits vorhandene Installation von Part-DB aktualisieren, muss man einfach das heruntergeladene Paket der neuen Part-DB Version im Installationsordner von Part-DB entpacken. Dabei müssen die bereits existierenden Dateien überschrieben werden. Für ein sauberes Update, bei dem die nicht mehr benötigten Dateien gelöscht werden, müssen Sie alle Dateien und Verzeichnisse, **ausser das Verzeichnis "data"** löschen. Im Verzeichnis "data" sind alle Ihre Einstellungen und hochgeladenen Dateien gespeichert, diese dürfen nicht gelöscht werden.
 
