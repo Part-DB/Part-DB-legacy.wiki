@@ -20,6 +20,12 @@ Die Part-DB enthält auch Bestandteile von Drittanbietern. Bei Fragen und Proble
   * Doxygen (Entwickler-Dokumentation): http://www.stack.nl/~dimitri/doxygen/
   * vLibTemplate (PHP/HTML Template-Engine): https://en.wikipedia.org/wiki/VlibTemplate
   * eagle3d (Footprint-Bilder): http://www.matwei.de/doku.php?id=de:eagle3d:eagle3d
+  * KiCAD (3D-Footprint Modelle): https://github.com/KiCad/kicad-library
+  * JQuery (JS-Framework): https://jquery.com/
+  * Bootstrap (CSS-Framework): https://getbootstrap.com/
+  * Bootswatch (Themes): http://bootswatch.com/
+  * X3DOM (3D-Viewer): https://www.x3dom.org/
+  * FontAwesome (Icon Bibliothek): http://fontawesome.io/
 
 ## Kosten
 
