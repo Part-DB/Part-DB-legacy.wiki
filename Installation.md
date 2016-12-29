@@ -32,7 +32,7 @@ quit
 
 Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des Webservers (unter Linux häufig "/var/www/").
 
-<note important>Den Link zur aktuellsten Version bitte von der [[https://github.com/sandboxgangster/Part-DB/releases|Downloadseite]] holen!
+<note important>Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen!
 </note>
 
 ```bash
