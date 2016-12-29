@@ -31,6 +31,7 @@ Die Part-DB enthält auch Bestandteile von Drittanbietern. Bei Fragen und Proble
   * Awesome Bootstrap Checkbox: https://github.com/flatlogic/awesome-bootstrap-checkbox
   * Fileinput: http://plugins.krajee.com/file-input
   * Datatables: https://datatables.net/
+  * Bootstrap Treeview: https://github.com/jonmiles/bootstrap-treeview
 
 ## Kosten
 
