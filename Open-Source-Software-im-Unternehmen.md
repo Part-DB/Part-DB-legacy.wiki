@@ -32,6 +32,7 @@ Die Part-DB enthält auch Bestandteile von Drittanbietern. Bei Fragen und Proble
   * Fileinput: http://plugins.krajee.com/file-input
   * Datatables: https://datatables.net/
   * Bootstrap Treeview: https://github.com/jonmiles/bootstrap-treeview
+  * TCPDF: https://tcpdf.org/
 
 ## Kosten
 
