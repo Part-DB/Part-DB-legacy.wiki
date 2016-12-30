@@ -28,7 +28,7 @@ mysql -u BENUTZERNAME -DATENBANKNAME -p
 quit
 ```
 
-##  Part-DB herunterladen und entpacken ==
+##  Part-DB herunterladen und entpacken
 
 Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des Webservers (unter Linux häufig "/var/www/").
 
