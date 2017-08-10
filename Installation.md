@@ -57,8 +57,6 @@ find part-db -type d -print0 | sudo xargs -0 chmod 555
 find part-db -type f -print0 | sudo xargs -0 chmod 444
 find part-db/data -type d -print0 | sudo xargs -0 chmod 755
 find part-db/data -type f -print0 | sudo xargs -0 chmod 644
-find part-db/documentation/dokuwiki/data -type d -print0 | sudo xargs -0 chmod 755
-find part-db/documentation/dokuwiki/data -type f -print0 | sudo xargs -0 chmod 644
 ```
 
 Hat man keinen direkten Zugriff auf das Dateisystem des Servers, können die Rechte mit einem FTP-Client gesetzt werden.
