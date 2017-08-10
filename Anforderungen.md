@@ -10,7 +10,7 @@ Damit Part-DB einwandfrei läuft, müssen folgende Kriterien erfüllt sein:
 
 ## Installation der notwendigen Serverkomponenten
 
-Wenn Sie Ihren eigenen Webserver aufsetzten möchten, finden Sie hier eine kleine Anleitung. Der Server kann dabei ein physischer Computer im Netzwerk, oder auch nur eine virtuelle Maschine (z.B. [[https://www.virtualbox.org/|VirtualBox]] oder [[http://www.vmware.com/de/|VMware]]) sein. Sie können Part-DB aber auch auf einem Webspace installieren, den Sie bei einem Hoster mieten, sofern dieser die Anforderungen von Part-DB erfüllt. Dann brauchen Sie die Serverkomponenten nicht selber zu installieren, sondern können direkt mit der [[Installation]] von Part-DB beginnen.
+Wenn Sie Ihren eigenen Webserver aufsetzten möchten, finden Sie hier eine kleine Anleitung. Der Server kann dabei ein physischer Computer im Netzwerk, oder auch nur eine virtuelle Maschine (z.B. [VirtualBox](https://www.virtualbox.org/) oder [VMware](http://www.vmware.com/de/)) sein. Sie können Part-DB aber auch auf einem Webspace installieren, den Sie bei einem Hoster mieten, sofern dieser die Anforderungen von Part-DB erfüllt. Dann brauchen Sie die Serverkomponenten nicht selber zu installieren, sondern können direkt mit der [[Installation]] von Part-DB beginnen.
 
 ### Debian / Ubuntu
 
