@@ -10,6 +10,7 @@
 ## Support
 
   * [[FAQ - Häufig gestellte Fragen]]
+  * [[Tips]]
 
   * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
 ## Lizenz
