@@ -6,3 +6,24 @@ So lässt `[b]Test[/b]` den Text **fett** erscheinen. Eine Übersicht über BBCo
 
 ## Reguläre Ausdrücke
 Es besteht die Möglichkeit in der Suchfunktion sogenannte [reguläre Ausdrücke](https://de.wikipedia.org/wiki/Regul%C3%A4rer_Ausdruck) zu verwenden: Dazu muss die Suchoption "RegEx Matching" aktiviert sein, oder der Ausdruck in Backslashes "\" gesetzt werden. So würde die Suche `\^BC\d{3}$\` nur Bauteile finden, die ein Wort "BC" gefolgt von genau drei Zahlen, finden.
+
+## Suchmodifikatoren
+Mit Hilfe von Suchmodifikatoren, kann man angeben, welches Feld mit welcher Suchwort durchsucht werden soll.
+So würde die Suche `inname:BC547` nur Bauteile liefern die im Namen BC547 stehen haben.
+Insgesamt gibt es bisher:
+* `inname:`: Durchsucht das Namensfeld
+* `indescription:` / `indesc:`: Durchsucht die Bauteilebeschreibungen
+* `incomment:`: Durchsucht Kommentare
+* `infootprint:` / `infoot:`: Durchsucht die Footprint
+* `incategory:` / `incat:`: Durchsucht Kategoriennamen
+* `inlocation:` / `inloc:`: Durchsucht die Lagerortsnamen
+* `insupplier:` / `insup:`: Durchsucht die Lieferanten
+* `inpartnr:`: Durchsucht Bestellnummern
+* `inmanufacturer:`: Durchsucht Herstellernamen.
+
+Hinweis: Diese Modifikatoren können auch in Verbindung mit Regulären Ausdrücken verwendet werden (z.B. `\inname:^BC547$\`
+
+
+
+
+
