@@ -28,8 +28,7 @@ quit
 
 Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des Webservers (unter Linux häufig "/var/www/").
 
-**Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen!**
-
+**Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen oder gleich die [aktuellste Entwicklungsversion](https://github.com/jbtronics/Part-DB/archive/nextgen.zip)!**
 ```bash
 wget -O part-db.tar.gz https://github.com/sandboxgangster/Part-DB/releases/download/v0.3.1/Part-DB_0.3.1.tar.gz
 sudo tar -xzf part-db.tar.gz -C /var/www
