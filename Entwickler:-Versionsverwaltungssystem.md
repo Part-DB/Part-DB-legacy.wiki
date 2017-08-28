@@ -60,3 +60,5 @@ Wird ein solcher Commit auf GitHub hochgeladen (git push), wird automatisch im e
 auf diesen Commit hinzugefügt. Zusätzlich wird dieses Issue automatisch geschlossen, sobald dieser Commit im
 master ankommt. Solange der Commit nur in einem separaten Branch existiert, bleibt das Issue offen.
 Es empfiehlt sich, dieses Issue dann von Hand zu schliessen.
+
+## Arbeitsablauf grafisch dargestellt
