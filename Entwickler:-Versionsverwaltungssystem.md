@@ -62,3 +62,4 @@ master ankommt. Solange der Commit nur in einem separaten Branch existiert, blei
 Es empfiehlt sich, dieses Issue dann von Hand zu schliessen.
 
 ## Arbeitsablauf grafisch dargestellt
+![](https://github.com/jbtronics/Part-DB/raw/namespaces/development/phpdoc/img/vcs_flow.png)
