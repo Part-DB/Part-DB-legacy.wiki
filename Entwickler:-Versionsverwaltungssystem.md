@@ -34,3 +34,29 @@ Jegliche Commits, die ab nun im master getätigt werden, müssen zwingend auch i
 
 **Niemals soll ein Commit direkt in einen solchen Release-Branch getätigt werden, das bringt nur den "working flow" durcheinander!**
 
+Die Release-Branches machen immer den folgenden, endlosen Zyklus durch (Beispiel für Version "0.3"):
+1. Branch "Part-DB-0.3.x" wird angelegt
+2. Im master werden Commits für die Version "0.3" getätigt und getestet
+3. Die Commits vom master werden in den Branch "Part-DB-0.3.x" übernommen (git merge)
+4. Im Branch "Part-DB-0.3.x" wird ein Tag für ein neues Release gesetzt (git tag)
+5. gehe wieder zu Schritt 2.
+
+## Tags
+Sobald nun eine Version veröffentlicht werden soll, wird im entsprechenden Branch (z.B. "Part-DB-0.3.x") ein Tag mit der Versionsbezeichnung nach dem Schema "v0.3.0.RC1" erstellt. Diese Versionsbezeichnung wird von GitHub automatisch als Release erkannt.
+`git checkout Part-DB-0.3.x                      (In den Branch "Part-DB-0.3.x" wechseln)`
+`git tag -a v0.3.0.RC1 -m 'Version 0.3.0 RC1'    (Tag "v0.3.0.RC1" mit dem Kommentar "Version 0.3.0 RC1" anlegen)`
+`git push origin v0.3.0.RC1                      (den neuen Tag auf GitHub hochladen)`          
+Nun kann auf GitHub das Release noch mit einer Beschreibung und dem *.tar.gz-Archiv ergänzt werden.
+
+## GitHub
+Link zum Projekt: https://github.com/jbtronics/Part-DB
+
+### Issues
+
+Als ToDo-Liste/Bugtracker verwenden wir die GitHub Issues Seite: https://github.com/sandboxgangster/Part-DB/issues
+GitHub erkennt in den Commit-Mitteilungen Verweise auf GitHub Issues, wenn sie bestimmte Kriterien erfüllen.
+Informationen dazu gibts hier: https://help.github.com/articles/closing-issues-via-commit-messages.
+Wird ein solcher Commit auf GitHub hochgeladen (git push), wird automatisch im entsprechenden Issue ein Verweis
+auf diesen Commit hinzugefügt. Zusätzlich wird dieses Issue automatisch geschlossen, sobald dieser Commit im
+master ankommt. Solange der Commit nur in einem separaten Branch existiert, bleibt das Issue offen.
+Es empfiehlt sich, dieses Issue dann von Hand zu schliessen.
