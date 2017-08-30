@@ -68,7 +68,8 @@ Hat man keinen direkten Zugriff auf das Dateisystem des Servers, können die Rec
 ## Installation der Abhängkeiten
 ### Auf Systemen mit Konsolenzugriff
 Part-DB verwendet [Composer](https://getcomposer.org/) zur Abhängigkeitsverwaltung, was bedeutet, dass die meisten benötigten Bibliotheken nicht Teil des Part-DB Repositories ist, sondern erst nachgeladen werden müssen:
-Dazu muss im Hauptverzeichniss von Part-DB der Befehl `php composer.phar install -o` (-o Option sollte weggelassen werden, wenn die Installation zur Weiterentwicklung des Codes verwendet wird) ausgeführt werden. Der Befehl lädt die benötigten Bibliotheken selbständig in der richtigen Version aus dem Internet und richtet diese ein.
+
+**Dazu muss im Hauptverzeichniss von Part-DB der Befehl `php composer.phar install -o`**(-o Option sollte weggelassen werden, wenn die Installation zur Weiterentwicklung des Codes verwendet wird) **ausgeführt werden.** Der Befehl lädt die benötigten Bibliotheken selbständig in der richtigen Version aus dem Internet und richtet diese ein.
 ### Auf Systemen ohne Konsolenzugriff
 Wenn es nicht möglich ist auf einem System Konsolenbefehle auszuführen, dann muss [diese](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) Zip-Datei heruntergeladen werden und der Ordner vendor/ in das Hauptverzeichnis von Part-DB kopiert werden.
 
