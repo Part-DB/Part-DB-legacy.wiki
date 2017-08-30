@@ -34,5 +34,7 @@ Möchte man sich alle Teile für einen bestimmten Lagerort oder ähnliches anzei
 
 Dies ist ebenfalls in einer Tabelle möglich: Klickt man dort auf einen blau markierten Link werden einem ebenfalls alle Teile mit dieser Eigenschaft aufgelistet.
 
-Möchte man sich alle Teile für z.B. einen bestimmten Lagerort auflisten, man aber kein Bauteil kennt, dass diesen Lagerort hat, so kann man mit Bearbeiten -> Lagerorte den Bearbeitungsdialog für Lagerorte aufrufen. Dort kann man, nachdem man den gewünschten Lagerort ausgesucht hat, auf den blau markierten Namen in der Überschrift (neben "Lagerort bearbeiten:") klicken. Dies führt einen ebenfalls zur gewünschten Übersichtsseite. Dies funktioniert ebenfalls für Kategorien, Hersteller und Footprints.
+Möchte man sich alle Teile für z.B. einen bestimmten Lagerort auflisten, man aber kein Bauteil kennt, dass diesen Lagerort hat, so kann man mit _Bearbeiten -> Lagerorte_ den Bearbeitungsdialog für Lagerorte aufrufen. Dort kann man, nachdem man den gewünschten Lagerort ausgesucht hat, auf den blau markierten Namen in der Überschrift (neben "Lagerort bearbeiten:") klicken. Dies führt einen ebenfalls zur gewünschten Übersichtsseite. Dies funktioniert ebenfalls für Kategorien, Hersteller und Footprints.
 
+## Alle Bauteile der Datenbank auflisten
+Möchte man sich alle Bauteile auflisten lassen, die in der Datenbank verfügbar sind, so kann man die Option _Zeige -> Alle Teile_ verwenden. Nach einer Ladezeit (abhängig von der Größe der Datenbank) werden alle Bauteile gelistet, die in der Datenbank existieren.
