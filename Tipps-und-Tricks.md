@@ -23,7 +23,11 @@ Insgesamt gibt es bisher:
 
 Hinweis: Diese Modifikatoren können auch in Verbindung mit Regulären Ausdrücken verwendet werden (z.B. `\inname:^BC547$\`
 
+## Neues Teil in aktueller Kategorie anlegen.
 
+Möchte man ein neues Teil in der selben Kategorie anlegen, wie das Teil, welches man gerade bearbeitet, so muss man auf der Bearbeitungsseite (edit_part_info.php) ganz herunter scrollen, bis zum Panel _Aktionen_ und dann dort auf den Button "Neues Bauteil erfassen". Man wird nun auf die Seite zum Anlegen neuer Bauteile geleitet, und sieht eine Eingabemaske, die mit den Werten des vorherigen Bauteils vorausgefüllt ist, unter anderem auch die Kategorie. Nun kann man die Werte so anpassen, das sie auf das neue Bauteil zutreffen und mit Klick auf "Bauteil erstellen" anlegen.
+
+Dies ist insbesondere dann hilfreich, wenn man viele Bauteile einer Kategorie anlegen möchte.
 
 
 
