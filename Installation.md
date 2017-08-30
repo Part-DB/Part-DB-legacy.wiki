@@ -93,7 +93,9 @@ Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann le
 
 ## Updates
 
-Möchte man eine bereits vorhandene Installation von Part-DB aktualisieren, muss man einfach das heruntergeladene Paket der neuen Part-DB Version im Installationsordner von Part-DB entpacken. Dabei müssen die bereits existierenden Dateien überschrieben werden. Für ein sauberes Update, bei dem die nicht mehr benötigten Dateien gelöscht werden, müssen Sie alle Dateien und Verzeichnisse, **ausser das Verzeichnis "data"** löschen. Im Verzeichnis "data" sind alle Ihre Einstellungen und hochgeladenen Dateien gespeichert, diese dürfen nicht gelöscht werden.
+Möchte man eine bereits vorhandene Installation von Part-DB aktualisieren, muss man einfach das heruntergeladene Paket der neuen Part-DB Version im Installationsordner von Part-DB entpacken (oder mit dem Befehl `git pull`, wenn Part-DB mit Git heruntergeladen wurde). Dabei müssen die bereits existierenden Dateien überschrieben werden. Für ein sauberes Update, bei dem die nicht mehr benötigten Dateien gelöscht werden, müssen Sie alle Dateien und Verzeichnisse, **ausser das Verzeichnis "data"** löschen. Im Verzeichnis "data" sind alle Ihre Einstellungen und hochgeladenen Dateien gespeichert, diese dürfen nicht gelöscht werden.
+
+**Wichtig: Nach jedem Update muss der Befehlt `php composer.phar update -o` durchgeführt werden, um auch die benötigten Bibliotheken und die Verweise auf interne Bestandteile auf den neusten Stand zu bringen. Sollte kein Konsolenzugriff möglich sein, dann sollte ein vendor/ folder aus einer aktuellen [vendor.zip](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) in das Hauptverzeichnis kopiert werden.**
 
 _Bei Part-DB vor der Version 0.3.0 gab es das Verzeichnis "data" noch nicht. Hier müssen Sie die Datei "config.php" und die Verzeichnisse "backup" (falls es benutzt wurde), "img" (falls Dateien hochgeladen wurden) und "media" (falls vorhanden) sichern._
 
