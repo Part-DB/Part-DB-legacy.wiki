@@ -37,7 +37,7 @@ sudo tar -xzf part-db.tar.gz -C /var/www
 Hat man keinen direkten Zugriff (z.B. über SSH) auf den Server, muss man die Dateien per FTP auf den Server hochladen. Dazu lädt man das Archiv auf dem persönlichen Computer herunter, entpackt es und kopiert die entpackten Dateien dann per FTP-Client (z.B. FileZilla) auf den Server.
 ##  Zugriffsrechte für Verzeichnisse setzen
 
-_Wenn man Part-DB direkt auf einem Linux/UNIX Server gemäss der Anleitung weiter oben (wget/tar) installiert hat (**nicht** über FTP hochgeladen!), kann dieser Abschnitt übersprungen werden, da im heruntergeladenen Archiv der Besitzer und die Rechte aller Dateien bereits korrekt (gemäss diesem Abschnitt) gesetzt sind. Beim Entpacken mit dem oben erwähnten tar-Befehl werden die Rechte für die entpackten Dateien dann automatisch aus dem Archiv übernommen._
+_Wenn man Part-DB direkt auf einem Linux/UNIX Server gemäß der Anleitung weiter oben (wget/tar) installiert hat (**nicht** über FTP hochgeladen!), kann dieser Abschnitt übersprungen werden, da im heruntergeladenen Archiv der Besitzer und die Rechte aller Dateien bereits korrekt (gemäß diesem Abschnitt) gesetzt sind. Beim Entpacken mit dem oben erwähnten tar-Befehl werden die Rechte für die entpackten Dateien dann automatisch aus dem Archiv übernommen._
 
 _Installiert man Part-DB auf eine andere Weise (z.B. per FTP-Upload), oder ist man sich unsicher, sollte man diesen Abschnitt nicht überspringen!_
 
@@ -64,6 +64,10 @@ Hat man keinen direkten Zugriff auf das Dateisystem des Servers, können die Rec
 **Lädt man die Dateien per FTP auf den Server, ist der Besitzer der Dateien häufig ein FTP-Benutzer, und nicht der Benutzer von Apache. In diesem Fall müssen die Rechte für "data" 775 bzw. 664, oder ev. sogar 777 bzw. 666 lauten, damit Apache auch Schreibrechte in diesem Verzeichnis erhält!**
 
 **Bei manchen Hostern kann man jedoch über ein Webinterface des Hosters den Besitzer der (per FTP hochgeladenen) Dateien ändern. Dies ist die bessere/sicherere Variante als die Anpassung der Dateirechte und sollte deshalb bevorzugt werden!**
+
+## Installation der Abhängkeiten
+Part-DB verwendet [Composer](https://getcomposer.org/) zur Abhängigkeitsverwaltung, was bedeutet, dass die meisten benötigten Bibliotheken nicht Teil des Part-DB Repositories ist, sondern erst nachgeladen werden müssen:
+Dazu muss im Hauptverzeichniss von Part-DB der Befehl `php composer.phar install -o` (-o Option sollte weggelassen werden, wenn die Installation zur Weiterentwicklung des Codes verwendet wird) ausgeführt werden. Der Befehl lädt die benötigten Bibliotheken selbständig in der richtigen Version aus dem Internet und richtet diese ein.
 
 ## Part-DB im Browser aufrufen
 
