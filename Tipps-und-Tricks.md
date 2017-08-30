@@ -38,3 +38,8 @@ Möchte man sich alle Teile für z.B. einen bestimmten Lagerort auflisten, man a
 
 ## Alle Bauteile der Datenbank auflisten
 Möchte man sich alle Bauteile auflisten lassen, die in der Datenbank verfügbar sind, so kann man die Option _Zeige -> Alle Teile_ verwenden. Nach einer Ladezeit (abhängig von der Größe der Datenbank) werden alle Bauteile gelistet, die in der Datenbank existieren.
+
+## Anderes Aussehen/Themes
+Part-DB unterstützt die Themen von [Bootswatch](https://bootswatch.com/) um ein anderes Aussehen zu erziehlen: So existieren etwa Themes, die Material Design von Android, oder dem Metro Design von Windows nachempfunden sind, oder auch Themen, welche einfach nur Farbe und Schriftart ändern.
+
+Um ein anderes Thema auszuwählen, kann unter _System -> Konfiguration_ im Reiter Aussehen mit der Option "CSS-Datei:" ein anderes Thema ausgewählt werden. Mit einem Klick auf Einstellungen übernehmen, wird das Thema angewandt. Möglicherweise muss die Seite mithilfe des Reload Button des Browsers aktualisiert werden, bevor die Änderung sichtbar wird.  
