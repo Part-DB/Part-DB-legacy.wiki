@@ -4,7 +4,7 @@
 * [[Anforderungen]]
 * [[Installation]]
 * [[Sicherheit]]
-* [[FAQ Häufig gestellte Fragen]]
+* [[FAQ - Häufig gestellte Fragen]]
 * [[Tipps und Tricks]]
 * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
 
@@ -15,3 +15,5 @@
 ## Weiterführende Informationen
 * [[GNU GPL v2]]
 * [[Open Source Software im Unternehmen]]
+* [mikrocontroller.net Thread](https://www.mikrocontroller.net/topic/305023)
+* [mikrocontroller.net Wiki](https://www.mikrocontroller.net/articles/Part-DB_RW_-_Lagerverwaltung)
