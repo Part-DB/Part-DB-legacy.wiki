@@ -11,8 +11,8 @@
 
   * [[FAQ - Häufig gestellte Fragen]]
   * [[Tipps und Tricks]]
-
   * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
+  * [[Screenshots]]
 ## Lizenz
 
   * [[Open-Source-Software im Unternehmen]]
