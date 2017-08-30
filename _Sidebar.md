@@ -7,6 +7,7 @@
 * [[FAQ - Häufig gestellte Fragen]]
 * [[Tipps und Tricks]]
 * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
+* [[Screenshots]]
 
 ## Für Entwickler
 * [[Entwickler: Styleguide]]
