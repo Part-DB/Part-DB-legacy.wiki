@@ -29,5 +29,10 @@ Möchte man ein neues Teil in der selben Kategorie anlegen, wie das Teil, welche
 
 Dies ist insbesondere dann hilfreich, wenn man viele Bauteile einer Kategorie anlegen möchte.
 
+## Alle Bauteile an einem bestimmten Lagerort oder mit einem bestimmten Footprint oder Hersteller anzeigen
+Möchte man sich alle Teile für einen bestimmten Lagerort oder ähnliches anzeigen lassen, dann kann man von der Informationsseite über ein bestimmtes Bauteil (show_part_info.php) auf den blau markierten Link in der Zeile mit der gewünschten Eigenschaft klicken (z.B. Lagerort). Dann werden einem alle Bauteile mit diesem Lagerort aufgelistet.
 
+Dies ist ebenfalls in einer Tabelle möglich: Klickt man dort auf einen blau markierten Link werden einem ebenfalls alle Teile mit dieser Eigenschaft aufgelistet.
+
+Möchte man sich alle Teile für z.B. einen bestimmten Lagerort auflisten, man aber kein Bauteil kennt, dass diesen Lagerort hat, so kann man mit Bearbeiten -> Lagerorte den Bearbeitungsdialog für Lagerorte aufrufen. Dort kann man, nachdem man den gewünschten Lagerort ausgesucht hat, auf den blau markierten Namen in der Überschrift (neben "Lagerort bearbeiten:") klicken. Dies führt einen ebenfalls zur gewünschten Übersichtsseite. Dies funktioniert ebenfalls für Kategorien, Hersteller und Footprints.
 
