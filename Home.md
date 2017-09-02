@@ -1,5 +1,11 @@
 # Part-DB
 
+## English
+
+### Installation
+  * [[EN: Requirements]]
+  * [[EN: Installation]]
+
 ## Deutsch
 
 ### Installation 
