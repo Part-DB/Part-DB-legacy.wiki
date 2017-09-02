@@ -1,17 +1,20 @@
 # Part-DB
-## Installation 
+
+## Deutsch
+
+### Installation 
 
   * [[Anforderungen]]
   * [[Installation]]
   * [[Sicherheit]]
 
-## Support
+### Support
 
   * [[FAQ - Häufig gestellte Fragen]]
   * [[Tipps und Tricks]]
   * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
   * [[Screenshots]]
-## Lizenz
+### Lizenz
 
   * [[Open-Source-Software im Unternehmen]]
   * [[GNU GPL v2]] (Lizenz von Part-DB, DokuWiki, Doxygen)
