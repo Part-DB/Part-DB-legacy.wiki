@@ -1,3 +1,9 @@
+# English
+* [[Home]]
+* [[Requirements|EN: Requirements]]
+* [[Installation|EN: Installation]]
+* [[Screenshots]]
+
 # Deutsch
 ## Für alle
 * [[Home]]
