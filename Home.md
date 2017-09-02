@@ -6,6 +6,9 @@
   * [[Requirements|EN: Requirements]]
   * [[Installation|EN: Installation]]
 
+### Support
+  * [[Screenshots]]
+
 ## Deutsch
 
 ### Installation 
