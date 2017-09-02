@@ -3,8 +3,8 @@
 ## English
 
 ### Installation
-  * [[EN: Requirements]]
-  * [[EN: Installation]]
+  * [[Requirements|EN: Requirements]]
+  * [[Installation|EN: Installation]]
 
 ## Deutsch
 
