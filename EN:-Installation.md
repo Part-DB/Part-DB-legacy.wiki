@@ -19,7 +19,7 @@ quit
 
 then test briefly to see if database access is working:
 
-``bash
+```bash
 mysql -u USERNAME -DATABASENAME -p
 quit
 ````
@@ -29,7 +29,7 @@ quit
 Then you download Part-DB and unpack the archive into the directory of the web server (often "/var/www/"under Linux).
 
 **Please download the link to the latest version from the [Download page](https://github.com/do9jhb/Part-DB/releases) or download the [current development version](https://github.com/jbtronics/Part-DB/archive/nextgen.zip)!**
-``bash
+```bash
 wget -O part-db.tar.gz https://github.com/sandboxgangster/Part-DB/releases/download/v0.3.1/Part-DB_0.3.1. tar. gz
 sudo tar -xzf part-db.tar.gz -C /var/wwww
 ````
@@ -50,7 +50,7 @@ In addition, all files should belong to the owner of Apache (normally "www-data"
 
 All this can be done on a Linux/UNIX server with the following commands:
 
-``bash
+```bash
 cd /var/wwww
 sudo chown -R www-data: www-data part-db
 find part-db -type d -print0 | sudo xargs -0 chmod 555
