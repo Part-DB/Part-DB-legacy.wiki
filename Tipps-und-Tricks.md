@@ -1,5 +1,7 @@
 # Tips und Tricks
 
+**Achtung: All diese Tipps beziehen sich immer auf die neuste Version aus dem nextgen Branch. Wird eine ältere Version eingesetzt, kann es sein das Funktionen, anders funktionieren oder gar nicht existieren**
+
 ## BBCode verwenden
 In den Bauteilefeldern "Beschreibung" und "Bemerkung" lässt sich BBCode zur besonderen Textauszeichnung verwenden:
 So lässt `[b]Test[/b]` den Text **fett** erscheinen. Eine Übersicht über BBCodes findet sich hier: https://de.wikipedia.org/wiki/BBCode
