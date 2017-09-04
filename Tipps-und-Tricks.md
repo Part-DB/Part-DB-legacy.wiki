@@ -44,4 +44,7 @@ Möchte man sich alle Bauteile auflisten lassen, die in der Datenbank verfügbar
 ## Anderes Aussehen/Themes
 Part-DB unterstützt die Themen von [Bootswatch](https://bootswatch.com/) um ein anderes Aussehen zu erziehlen: So existieren etwa Themes, die Material Design von Android, oder dem Metro Design von Windows nachempfunden sind, oder auch Themen, welche einfach nur Farbe und Schriftart ändern.
 
-Um ein anderes Thema auszuwählen, kann unter _System -> Konfiguration_ im Reiter Aussehen mit der Option "CSS-Datei:" ein anderes Thema ausgewählt werden. Mit einem Klick auf Einstellungen übernehmen, wird das Thema angewandt. Möglicherweise muss die Seite mithilfe des Reload Button des Browsers aktualisiert werden, bevor die Änderung sichtbar wird.  
+Um ein anderes Thema auszuwählen, kann unter _System -> Konfiguration_ im Reiter Aussehen mit der Option "CSS-Datei:" ein anderes Thema ausgewählt werden. Mit einem Klick auf Einstellungen übernehmen, wird das Thema angewandt. Möglicherweise muss die Seite mithilfe des Reload Button des Browsers aktualisiert werden, bevor die Änderung sichtbar wird.
+
+## TreeView Link in neuem Tab öffnen
+Möchte man einen Link aus der Baumansicht der linken Seite, in einem neuem Tab öffnen (z.B. um schnell zwischen zwei Kategorien wechseln zu können), so muss man eine Rechtsklick auf den Eintrag wirken. Die gewünschte Seite sollte sich nun in einem neuen Browsertab öffnen.
