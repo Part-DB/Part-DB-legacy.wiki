@@ -18,6 +18,7 @@
 ## Für Entwickler
 * [[Entwickler: Styleguide]]
 * [[Entwickler: Versionsverwaltungssystem]]
+* [[Entwickler: Codedokumentation]]
 
 ## Weiterführende Informationen
 * [[GNU GPL v2]]
