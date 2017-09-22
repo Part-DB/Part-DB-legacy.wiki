@@ -3,7 +3,8 @@
 Falls ein Benutzer sein Password vergessen hat, gibt es folgende Möglichkeiten:
 
 # Mit Administratorrechten
-Ein Administrator kann die Passwörter anderer Benutzer zurücksetzen: Dazu muss er `System->Benutzer` aufrufen und den gewünschten Benutzer auswählen. Im Tab "Passwort setzen" kann ein neues Passwort für den Benutzer gesetzt werden.
+Ein Administrator kann die Passwörter anderer Benutzer zurücksetzen: 
+Dazu muss er `System->Benutzer` aufrufen und den gewünschten Benutzer auswählen. Im Tab "Passwort setzen" kann ein neues Passwort für den Benutzer gesetzt werden.
 
 # Mit reset_admin_pw.php
 Sollte es nicht möglich sein mit Hilfe der oben genannten Methode ein Passwort zu ändern (z.B. weil der Administrator sein Password vergessen hat), kann man das Passwort wie folgt ändern (Zugriff auf den Webserver benötigt): 
