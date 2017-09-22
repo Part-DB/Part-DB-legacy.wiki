@@ -12,6 +12,7 @@
 * [[Sicherheit]]
 * [[FAQ - Häufig gestellte Fragen]]
 * [[Tipps und Tricks]]
+* [[Passwort zurücksetzen]]
 * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
 * [[Screenshots]]
 
