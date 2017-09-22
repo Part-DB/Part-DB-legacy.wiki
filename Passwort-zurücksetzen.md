@@ -9,5 +9,5 @@ Ein Administrator kann die Passwörter anderer Benutzer zurücksetzen: Dazu muss
 Sollte es nicht möglich sein mit Hilfe der oben genannten Methode ein Passwort zu ändern (z.B. weil der Administrator sein Password vergessen hat), kann man das Passwort wie folgt ändern (Zugriff auf den Webserver benötigt): 
 1. Kopiere die Datei `reset_admin_pw.php.noexec` aus dem Ordner `readme/` in das Wurzelverzeichnis von Part-DB.
 2. Benenne die Datei in `reset_admin_pw.php` um.
-3. Rufe http://Dein-Server.de/reset_admin_pw.php in einem Browser auf. Das Passwort des Hauptadministrators wird zurückgesetzt und der Benutzername und das neue Passwort wird angezeigt. 
+3. Rufe http://Dein-Server.foo/reset_admin_pw.php in einem Browser auf. Das Passwort des Hauptadministrators wird zurückgesetzt und der Benutzername und das neue Passwort wird angezeigt. 
 4. Ändere das Passwort des Administrators und lösche die `reset_admin_pw.php` Datei.
