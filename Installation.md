@@ -87,6 +87,8 @@ Schlägt dieses Update fehl, sollten Sie überprüfen ob der angegebene Benutzer
 
 Ist das Update erfolgreich durchgelaufen, ist Part-DB vollständig einsatzbereit!
 
+Mit einem Klick auf das Usericon in der oberen rechten Ecke, kann man den Login Dialog aufrufen: Der Standardlogin ist: Benutzername: "admin" und Passwort: "admin" (ohne Anführungszeichen).
+
 ## Funktion von .htaccess überprüfen
 
 Ob der Server die .htaccess-Dateien auch wirklich richtig interpretiert, kann leicht überprüft werden indem man z.B. versucht, die Seite <http://localhost/part-db/data/> aufzurufen. Dort muss die Fehlermeldung "403 Forbidden" erscheinen. Für den Fall dass der Verzeichnisschutz nicht funktioniert, gibt es in "data" vorsichtshalber noch eine "index.html", die direkt auf die Startseite von Part-DB umleitet. Dies ersetzt aber keineswegs den Verzeichnisschutz der .htaccess!
