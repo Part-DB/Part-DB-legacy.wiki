@@ -86,6 +86,8 @@ Dies sollte mit folgendem Befehl möglich sein:
 
 Damit wird die Sprache "Deutsch (Deutschland)" installiert. Es kann sein, dass man "de_DE.utf8@euro" eingeben muss, damit das Eurozeichen als Währungssymbol verwendet wird.
 
+Unter Windows ist dies nicht (zumindest unter Apache) nicht nötig, dort wird immer die Sprache des Systems verwendet.
+
 ## Installation von Part-DB
 
 Ist die Installation der Serverkomponenten erfolgreich abgeschlossen, kann man nun mit der Installation von Part-DB beginnen. Wie das geht, ist [hier](Installation) beschrieben.
