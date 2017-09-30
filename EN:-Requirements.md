@@ -15,9 +15,9 @@ If you want to set up your own web server, you will find a small manual here. Th
 
 All the necessary components can be installed via the terminal (or in the software center):
 * **PHP7:**
-``sudo apt-get install apache2 php7.0 mysql-server php7.0-mysql php7.0-curl libapache2-mod-php7.0 phpmyadmin php7.0-opcache``
+``sudo apt-get install apache2 php7.0 mysql-server php7.0-mysql php7.0-curl libapache2-mod-php7.0 phpmyadmin php7.0-opcache php7.0-gettext``
 * **PHP5:**
-``sudo apt-get install apache2 php5 mysql-server php5-mysql php5-curl libapache2-mod-php5 phpmyadmin``
+``sudo apt-get install apache2 php5 mysql-server php5-mysql php5-curl libapache2-mod-php5 php5-gettext phpmyadmin``
 
 
 When installing MySQL, a password for the MySQL user "root" is requested. Don't leave this field empty, otherwise you won't have access via phpMyAdmin! You need this password (which **not** must match the password of the system user "root") to log in later via phpMyAdmin.
