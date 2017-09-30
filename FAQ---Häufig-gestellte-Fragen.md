@@ -24,7 +24,7 @@ Im Moment geht das leider nicht einfacher. Der einzige Workaround wird im Hinwei
 
 ### Beim wählen der Sprache kommt immer "Die gewählte Sprache wird vom Server nicht unterstützt."!
 
-Diese Fehlermeldung bedeutet, dass auf Ihrem Server-Betriebssystem die gewählte Sprache nicht installiert ist. Falls Sie einen Linux-Server haben, können Sie die Sprache wie [[Anforderungen#Installation_der_Sprachdateien|hier]] beschrieben installieren. Ist die Installation von zusätzlichen Sprachen auf Ihrem Server nicht möglich, können Sie die Sprache "POSIX" wählen, diese sollte auf jedem System verfügbar sein. Zusätzlich müssen Sie in Ihrer Konfigurationsdatei die zu verwendende Währung definieren. Dazu fügen Sie in der Datei "data/config.php" diese Zeile ein (z.B. für Euro):
+Diese Fehlermeldung bedeutet, dass auf Ihrem Server-Betriebssystem die gewählte Sprache nicht installiert ist. Falls Sie einen Linux-Server haben, können Sie die Sprache wie [[hier|Anforderungen#Installation_der_Sprachdateien]] beschrieben installieren. Ist die Installation von zusätzlichen Sprachen auf Ihrem Server nicht möglich, können Sie die Sprache "POSIX" wählen, diese sollte auf jedem System verfügbar sein. Zusätzlich müssen Sie in Ihrer Konfigurationsdatei die zu verwendende Währung definieren. Dazu fügen Sie in der Datei "data/config.php" diese Zeile ein (z.B. für Euro):
 ``
 $manual_config['money_format']['POSIX'] = '%!n €';
 ``
