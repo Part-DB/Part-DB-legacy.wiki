@@ -2,10 +2,10 @@
 
 Damit Part-DB einwandfrei läuft, müssen folgende Kriterien erfüllt sein:
 
-  * Webserver mit mindestens 15MB Platz (mit Footprint-Bilder mindestens 60MB)
-  * **PHP >= 5.6.0** (niedrigere Versionen nicht getestet), empfohlen wird php7 mit [PDO](http://php.net/manual/de/book.pdo.php) inkl. [MySQL Plugin](http://www.php.net/manual/de/ref.pdo-mysql.php) und [MBStrings](http://php.net/manual/de/book.mbstring.php|mbstring), weiterhin wird die [Gettext](http://php.net/manual/de/book.gettext.php)-Erweiterung benötigt
+  * Webserver mit mindestens 20MB Platz (mit Footprint-Bilder mindestens 60MB)
+  * **PHP >= 5.6.0** empfohlen, (niedrigere Versionen nicht getestet, minimum 5.4.0), empfohlen wird php7 mit [PDO](http://php.net/manual/de/book.pdo.php) inkl. [MySQL Plugin](http://www.php.net/manual/de/ref.pdo-mysql.php) und [MBStrings](http://php.net/manual/de/book.mbstring.php|mbstring), weiterhin wird die [Gettext](http://php.net/manual/de/book.gettext.php)-Erweiterung benötigt. Empfohlen wird auch die Installation der [Intl-Erweiterung](http://php.net/manual/de/book.intl.php) und der [curl-Erweiterung](http://php.net/manual/de/book.curl.php)
   * Empfohlen wird die Installation eines Caches (wie php7.0-opcache) um die Performance zu erhöhen
-  * MySQL Datenbank mit der Speicherengine InnoDB (MariaDB wurde auch schon erfolgreich getestet)
+  * MySQL/MariaDB Datenbank mit der Speicherengine InnoDB
   * Webbrowser mit JavaScript und HTML5 Unterstützung.
 
 ## Installation der notwendigen Serverkomponenten
@@ -16,9 +16,9 @@ Wenn Sie Ihren eigenen Webserver aufsetzten möchten, finden Sie hier eine klein
 
 Alle erforderlichen Komponenten können über das Terminal installiert werden (oder auch im Software-Center):
 * **PHP7:**
-``sudo apt-get install apache2 php7.0 mysql-server php7.0-mysql php7.0-curl libapache2-mod-php7.0 phpmyadmin php7.0-opcache php7.0-gettext``
+``sudo apt-get install apache2 php7.0 mysql-server php7.0-mysql php7.0-curl libapache2-mod-php7.0 phpmyadmin php7.0-opcache php7.0-gettext php7.0-intl``
 * **PHP5:**
-``sudo apt-get install apache2 php5 mysql-server php5-mysql php5-curl libapache2-mod-php5 php5-gettext phpmyadmin``
+``sudo apt-get install apache2 php5 mysql-server php5-mysql php5-curl libapache2-mod-php5 php5-gettext php5-intl phpmyadmin``
 
 
 Bei der Installation von MySQL wird nach einem Passwort für den MySQL-Benutzer "root" gefragt. Lassen Sie dieses Feld auf keinen Fall leer, sonst haben Sie später keinen Zugriff über phpMyAdmin! Dieses Passwort (das **nicht** mit dem Passwort des System-Benutzers "root" übereinstimmen muss) brauchen Sie, um sich später über phpMyAdmin einzuloggen.
