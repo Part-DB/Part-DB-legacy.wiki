@@ -71,7 +71,7 @@ Part-DB verwendet [Composer](https://getcomposer.org/) zur Abhängigkeitsverwalt
 
 **Dazu muss im Hauptverzeichniss von Part-DB der Befehl `php composer.phar install -o`**(-o Option sollte weggelassen werden, wenn die Installation zur Weiterentwicklung des Codes verwendet wird) **ausgeführt werden.** Der Befehl lädt die benötigten Bibliotheken selbständig in der richtigen Version aus dem Internet und richtet diese ein.
 ### Auf Systemen ohne Konsolenzugriff
-Wenn es nicht möglich ist auf einem System Konsolenbefehle auszuführen, dann muss [diese](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) Zip-Datei heruntergeladen werden und der Ordner vendor/ in das Hauptverzeichnis von Part-DB kopiert werden.
+Wenn es nicht möglich ist auf einem System Konsolenbefehle auszuführen, dann muss [diese](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) Zip-Datei heruntergeladen werden und der Ordner vendor/ in das Hauptverzeichnis von Part-DB kopiert werden. Bei einer Release Version ist empfohlen, die vendor_optimized.zip zu verwenden, die sich auf der Release Seite befindet. Diese Version bietet eine Geschwindigkeitsvorteil, muss aber gegen, die "normale" vendor.zip ausgetauscht werden, wenn auf eine nicht Release version geupdated wird. 
 
 ## Part-DB im Browser aufrufen
 
