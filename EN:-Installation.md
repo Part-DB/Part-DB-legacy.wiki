@@ -75,7 +75,7 @@ Part-DB uses[Composer](https://getcomposer.org/) for dependency management, whic
 The command loads the required libraries automatically from the Internet in the correct version and sets them up.
 
 ### On systems without console access
-If it is not possible to run console commands on a system, then [this](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) Zip file must be downloaded and the vendor/ folder from ZIP must be copied to the main Part-DB directory.
+If it is not possible to run console commands on a system, then [this](https://github.com/jbtronics/Part-DB/blob/gh-pages/vendor.zip?raw=true) Zip file must be downloaded and the vendor/ folder from ZIP must be copied to the main Part-DB directory. For a release version it is recommended to use vendor_optimized. zip, which is located on the release page. This version offers a speed advantage, but needs to be replaced with the "normal" vendor. zip when upgrading to a non-release version. 
 
 ## Open Part-DB in your browser
 
