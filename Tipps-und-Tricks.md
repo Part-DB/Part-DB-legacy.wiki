@@ -48,3 +48,6 @@ Um ein anderes Thema auszuwählen, kann unter _System -> Konfiguration_ im Reite
 
 ## TreeView Link in neuem Tab öffnen
 Möchte man einen Link aus der Baumansicht der linken Seite, in einem neuem Tab öffnen (z.B. um schnell zwischen zwei Kategorien wechseln zu können), so muss man eine Rechtsklick auf den Eintrag wirken. Die gewünschte Seite sollte sich nun in einem neuen Browsertab öffnen.
+
+## Barcodescanner auf Androidsmartphones
+Wenn auf einem Androidsmartphone die App [ZXing](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) installiert ist, so kann man sie verwenden, um mit dem Handy die Barcodes auf Bauteilelabeln zu scannen. Um diese Funktion zu benutzen, müssen sie ZXing installieren und danach Part-DB in der mobilen Ansicht aufrufen. Es sollte in der Menüleiste ein Button mit einem Barcodesymbol erscheinen. Wenn sie darauf tippen, öffnet sich ZXing und sie können den Barcode scannen. Wird der Barcode korrekt erkannt, so wird die Übersichtsseite des Bauteils geöffnet.
