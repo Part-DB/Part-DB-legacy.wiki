@@ -64,6 +64,7 @@ Oftmals werden Sonderzeichen wie ein Omega (für Ohm) oder andere Währungssymbo
 | B             | Beta (β) |
 | C             | Gamma (γ) |
 | D             | Delta (δ) |
+| E             | Euro (€) |
 | L             | Pfund Symbol (£) |
 | Y             | Yen (¥) |
 | O (keine Null)| Internationales Währungssymbol (¤) |
