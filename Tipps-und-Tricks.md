@@ -66,7 +66,8 @@ Oftmals werden Sonderzeichen wie ein Omega (für Ohm) oder andere Währungssymbo
 | D             | Delta (δ) |
 | L             | Pfund Symbol (£) |
 | Y             | Yen (¥) |
-| O             | Internationales Währungssymbol (¤) |
+| O (keine Null)| Internationales Währungssymbol (¤) |
+| Q             | Copyrightsymbol (©) |
 | 1             | Summenzeichen (∑) |
 | 2             | Integral (∫) |
 | 3             | Kleiner-Gleich Zeichen (≤)  |
