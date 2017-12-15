@@ -58,4 +58,17 @@ Oftmals werden Sonderzeichen wie ein Omega (für Ohm) oder andere Währungssymbo
 | ALT + Taste   | Erzeugtes Symbol |
 | ------------- | ------------- |
 | W             | Omega/Ohm   |
-| U oder M  | Micro  |
+| U oder M      | Micro  |
+| P             | Phi  |
+| A             | Alpha |
+| B             | Beta |
+| C             | Gamma |
+| D             | Delta |
+| L             | Pfund Symbol |
+| Y             | Yen |
+| O             | Internationales Währungssymbol |
+| 1             | Summenzeichen |
+| 2             | Integral |
+| 3             | Kleiner-Gleich Zeichen |
+| 4             | Größer-Gleich Zeichen |
+| 5             | Pi |
