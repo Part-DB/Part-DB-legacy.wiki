@@ -74,3 +74,5 @@ Oftmals werden Sonderzeichen wie ein Omega (für Ohm) oder andere Währungssymbo
 | 3             | Kleiner-Gleich Zeichen (≤)  |
 | 4             | Größer-Gleich Zeichen (≥) |
 | 5             | Pi (π) |
+
+![Sonderzeichen Layout](https://raw.githubusercontent.com/jbtronics/Part-DB/nextgen/documentation/special_chars-layout.png)
