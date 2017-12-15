@@ -51,3 +51,11 @@ Möchte man einen Link aus der Baumansicht der linken Seite, in einem neuem Tab 
 
 ## Barcodescanner auf Androidsmartphones
 Wenn auf einem Androidsmartphone die App [ZXing](https://play.google.com/store/apps/details?id=com.google.zxing.client.android&hl=de) installiert ist, so kann man sie verwenden, um mit dem Handy die Barcodes auf Bauteilelabeln zu scannen. Um diese Funktion zu benutzen, müssen sie ZXing installieren und danach Part-DB in der mobilen Ansicht aufrufen. Es sollte in der Menüleiste ein Button mit einem Barcodesymbol erscheinen. Wenn sie darauf tippen, öffnet sich ZXing und sie können den Barcode scannen. Wird der Barcode korrekt erkannt, so wird die Übersichtsseite des Bauteils geöffnet.
+
+## Sonderzeichen mit Tastatur eingeben
+Oftmals werden Sonderzeichen wie ein Omega (für Ohm) oder andere Währungssymbole benötigt. Diese können eingegeben werden, indem die ALT-Taste auf der Tastatur in Kombination mit einer anderen Taste gedrückt wird. Für genaue Infos, welche Tasten welches Symbol ergeben, siehe nachfolgende Tabelle:
+
+| ALT + Taste   | Erzeugtes Symbol |
+| ------------- | ------------- |
+| W             | Omega/Ohm   |
+| U oder M  | Micro  |
