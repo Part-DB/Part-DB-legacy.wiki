@@ -2,6 +2,10 @@
 * [[Home]]
 * [[Requirements|EN: Requirements]]
 * [[Installation|EN: Installation]]
+* [[Security|EN: Security]]
+* [[FAQ: Frequently Asked Questions| EN: FAQ Frequently Asked Questions]]
+* [[Tips and tricks | EN: Tips and tricks]]
+* [[Reset Password | EN: Reset Password]]
 * [[Screenshots]]
 
 # Deutsch
