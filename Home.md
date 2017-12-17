@@ -5,8 +5,12 @@
 ### Installation
   * [[Requirements|EN: Requirements]]
   * [[Installation|EN: Installation]]
+  * [[Security|EN: Security]]
 
 ### Support
+  * [[FAQ: Frequently Asked Questions| EN: FAQ Frequently Asked Questions]]
+  * [[Tips and tricks | EN: Tips and tricks]]
+  * [[Reset Password | EN: Reset Password]]
   * [[Screenshots]]
 
 ## Deutsch
@@ -24,6 +28,7 @@
   * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
   * [[Screenshots]]
   * [[Passwort zurücksetzen]]
+
 ### Lizenz
 
   * [[Open-Source-Software im Unternehmen]]
