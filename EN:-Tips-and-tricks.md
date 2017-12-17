@@ -13,15 +13,15 @@ There is the possibility to use so called[regular expressions](https://de.wikipe
 With the help of search modifiers, you can specify which field should be searched with which keyword.
 So the search `inname: BC547` would only return parts that are in the name BC547.
 All in all, there is so far:
-`inname: `: Searches the name field
-`indescription: ` / `indesc: `: Searches the part descriptions
-`incomment: `: Search Comments
-`infootprint: ` / `infoot: `: Searches the footprint
-`incategory: ` / `incat: `: search category names
-`inlocation: ` / `inloc: `: Searches the storage location names
-`insupplier: ` / `insup: `: Search the suppliers
-`inpartnr: `: search order numbers
-`inmanufacturer: `: Search manufacturer name.
+* `inname: `: Searches the name field
+* `indescription: ` / `indesc: `: Searches the part descriptions
+* `incomment: `: Search Comments
+* `infootprint: ` / `infoot: `: Searches the footprint
+* `incategory: ` / `incat: `: search category names
+* `inlocation: ` / `inloc: `: Searches the storage location names
+* `insupplier: ` / `insup: `: Search the suppliers
+* `inpartnr: `: search order numbers
+* `inmanufacturer: `: Search manufacturer name.
 
 Note: These modifiers can also be used in conjunction with regular expressions (e. g. `\inname: ^BC547$\`.
 
@@ -65,14 +65,14 @@ Often special characters such as an omega (for ohm) or other currency symbols ar
 | C             | Gamma (γ) |
 | D             | Delta (δ) |
 | E             | Euro (€) |
-| L             | Pfund Symbol (£) |
+| L             | Pound Symbol (£) |
 | Y             | Yen (¥) |
-| O (keine Null)| Internationales Währungssymbol (¤) |
-| Q             | Copyrightsymbol (©) |
-| 1             | Summenzeichen (∑) |
+| O (keine Null)| International currency symbol (¤) |
+| Q             | Copyright symbol (©) |
+| 1             | Summen character (∑) |
 | 2             | Integral (∫) |
-| 3             | Kleiner-Gleich Zeichen (≤)  |
-| 4             | Größer-Gleich Zeichen (≥) |
+| 3             | Less-or-equal char (≤)  |
+| 4             | Greater-or-equal char (≥) |
 | 5             | Pi (π) |
 
 ![Special Characters Layout](https://raw.githubusercontent.com/jbtronics/Part-DB/nextgen/documentation/special_chars-layout.png)
