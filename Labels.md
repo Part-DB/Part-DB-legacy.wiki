@@ -25,7 +25,8 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden:
 | %FOOT_FULL%  | Der Footprint (inklusive Pfad), der dem Bauteil zugeordnet ist  | Bedrahtet->DIP->DIP-32  |
 | %MANUFACT%  | Der Hersteller, der dem Bauteil zugeordnet ist  | Atmel  |
 | %MANUFACT_FULL%  | Der Hersteller (inklusive Pfad), der dem Bauteil zugeordnet ist  | Halbleiterhersteller->Atmel  |
-| %SUPPLIER  | Der erste Lieferant, der dem Bauteil zugeordnet ist  | Reichelt  |
+| %SUPPLIER%  | Der erste Lieferant, der dem Bauteil zugeordnet ist  | Reichelt  |
+| %SUPPLIER_FULL%  | Der erste Lieferant (inklusive Pfad), der dem Bauteil zugeordnet ist  | OnlineAnbieter->Reichelt  |
 | %ORDER_NR%  | Die Bestellnummer, des ersten Lieferanten  | ATMEGA328-P  |
 | %STORELOC%  | Der Lagerort, der dem Bauteil zugeordnet ist  | Halbleiter I-A1  |
 | %STORELOC_FULL% | Der Lagerort (inklusive Pfad), der dem Bauteil zugeordnet ist | Werkstatt->Halbleiter I-A1|
