@@ -1,6 +1,6 @@
 # Labels
 
-Für Bauteile können Beschriftungslabels (wenn gewünscht mit Barcodes erzeugt werden)
+Für Bauteile können Beschriftungslabels (wenn gewünscht mit Barcodes) erzeugt werden.
 
 ## Benutzerdefinierter Text
 
