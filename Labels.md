@@ -27,3 +27,5 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden:
 | %MANUFACT_FULL%  | Der Hersteller (inklusive Pfad), der dem Bauteil zugeordnet ist  | Halbleiterhersteller->Atmel  |
 | %SUPPLIER  | Der erste Lieferant, der dem Bauteil zugeordnet ist  | Reichelt  |
 | %ORDER_NR%  | Die Bestellnummer, des ersten Lieferanten  | ATMEGA328-P  |
+| %STORELOC%  | Der Lagerort, der dem Bauteil zugeordnet ist  | Halbleiter I-A1  |
+| %STORELOC_FULL% | Der Lagerort (inklusive Pfad), der dem Bauteil zugeordnet ist | Werkstatt->Halbleiter I-A1|
