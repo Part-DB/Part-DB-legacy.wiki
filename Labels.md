@@ -8,6 +8,13 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden:
 
 ### Allgemein
 
+| Platzhalter  | Beschreibung  | Beispiel  |
+|---|---|---|
+| %USERNAME%  | Der Benutzername des aktuellen Benutzers  | admin  |
+| %USERNAME_FULL%  | Der vollständige Name des aktuellen Benutzers  | Max Muster  |
+| %DATETIME%  | Das aktuelle Datum/Zeit in der konfigurierten locale  | 31.12.2017, 18:34:11  |
+| %INSTALL_NAME% | Der Name der aktuellen Installation (siehe $config['partdb_title']) | Part-DB |
+
 ### Bauteile
 
 | Platzhalter  | Beschreibung  | Beispiel  |
