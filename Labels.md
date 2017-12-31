@@ -18,11 +18,12 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden:
 | %COMMENT%  | Der Kommentar zum Bauteil  | Gut für Mikrocontrollerprojekte  |
 | %MININSTOCK%  | Die Anzahl, die mindestens vorhanden sein muss  | 10  |
 | %INSTOCK%  | Die tatsächlich vorhandene Anzahl  | 15  |
+| %AVGPRICE%  | Der durchschnittliche Preis des Bauteils (ohne Währungssymbol)  | 2,6  |
 | %CAT%  | Der Name der Kategorie, die dem Bauteil zugeordnet ist  | AVRs  |
 | %CAT_FULL%  | Der Name (inklusive Pfad) der zugeordneten Kategorie  | Aktiv->MCUs->AVRs  |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| %FOOT%  | Der Footprint, der dem Bauteil zugeordnet ist  | DIP-32  |
+| %FOOT_FULL%  | Der Footprint (inklusive Pfad), der dem Bauteil zugeordnet ist  | Bedrahtet->DIP->DIP-32  |
+| %MANUFACT%  | Der Hersteller, der dem Bauteil zugeordnet ist  | Atmel  |
+| %MANUFACT_FULL%  | Der Hersteller (inklusive Pfad), der dem Bauteil zugeordnet ist  | Halbleiterhersteller->Atmel  |
+| %SUPPLIER  | Der erste Lieferant, der dem Bauteil zugeordnet ist  | Reichelt  |
+| %ORDER_NR%  | Die Bestellnummer, des ersten Lieferanten  | ATMEGA328-P  |
