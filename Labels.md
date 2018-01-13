@@ -46,5 +46,8 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden 
 | %ID%  | Die interne ID des Lagerortes  | 75  |
 | %NAME%  | Der Name des Lagerortes  | Halbleiter II-A3  |
 | %COMMENT%  | Der Kommentar zum Lagerort  | Wichtige Bauteile  |
-| %FULL_PATH%  | Der volle Pfad zum Lagerort (inklusive dem Lagerort selbst)  | Halbleiter II → Halbleiter II-A → Halbleiter IIA3  |
-| %PARENT_NAME | Der Name der übergeordneten Kategorie | Halbleiter II-A |
+| %FULL_PATH%  | Der volle Pfad zum Lagerort (inklusive dem Lagerort selbst)  | Halbleiter II → Halbleiter II-A → Halbleiter II-A3  |
+| %PARENT_NAME% | Der Name des übergeordneten Lagerortes | Halbleiter II-A |
+| %PARENT_FULL_PATH% | Der volle Pfad zum übergeordneten Lagerort | Halbleiter II → Halbleiter II-A |
+| %IS_FULL% | "Ja", wenn der Lagerort als voll markiert ist, "Nein" wenn nicht | Ja |
+| %PARTS_COUNT% | Die Anzahl der Bauteile, die an diesem Lagerort aufbewahrt werden |
