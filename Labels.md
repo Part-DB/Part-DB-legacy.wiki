@@ -50,4 +50,4 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden 
 | %PARENT_NAME% | Der Name des übergeordneten Lagerortes | Halbleiter II-A |
 | %PARENT_FULL_PATH% | Der volle Pfad zum übergeordneten Lagerort | Halbleiter II → Halbleiter II-A |
 | %IS_FULL% | "Ja", wenn der Lagerort als voll markiert ist, "Nein" wenn nicht | Ja |
-| %PARTS_COUNT% | Die Anzahl der Bauteile, die an diesem Lagerort aufbewahrt werden |
+| %PARTS_COUNT% | Die Anzahl der Bauteile, die an diesem Lagerort aufbewahrt werden | 10 | 
