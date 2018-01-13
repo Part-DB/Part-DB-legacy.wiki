@@ -39,3 +39,13 @@ Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden 
 | %ORDER_NR%  | Die Bestellnummer, des ersten Lieferanten  | ATMEGA328-P  |
 | %STORELOC%  | Der Lagerort, der dem Bauteil zugeordnet ist  | Halbleiter I-A1  |
 | %STORELOC_FULL% | Der Lagerort (inklusive Pfad), der dem Bauteil zugeordnet ist | Werkstatt->Halbleiter I-A1|
+
+### Lagerorte
+| Platzhalter  | Beschreibung  | Beispiel  |
+|---|---|---|
+| %ID%  | Die interne ID des Lagerortes  | 75  |
+| %NAME%  | Der Name des Lagerortes  | Halbleiter II-A3  |
+| %COMMENT%  | Der Kommentar zum Lagerort  | Wichtige Bauteile  |
+| %FULL_PATH%  | Der volle Pfad zum Lagerort (inklusive dem Lagerort selbst)  | Halbleiter II →
+Halbleiter II-A → Halbleiter IIA3  |
+| %PARENT_NAME | Der Name der übergeordneten Kategorie | Halbleiter II-A |
