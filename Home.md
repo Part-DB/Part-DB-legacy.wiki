@@ -28,6 +28,7 @@
   * [[Kontakt - Fehler melden, Verbesserungsvorschläge, Kritik]]
   * [[Screenshots]]
   * [[Passwort zurücksetzen]]
+  * [[Labels]]
 
 ### Lizenz
 
