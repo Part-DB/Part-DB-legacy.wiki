@@ -9,6 +9,8 @@
 <img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/list_categories.png" width="720px">
 <img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/login.png" width="720px">
 <img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/part_details.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics2.png" width="720px">
 
 ## Part-DB 0.4
 
