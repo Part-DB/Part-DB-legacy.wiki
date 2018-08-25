@@ -1,5 +1,8 @@
 # Requirements 
 
+### Installation via Docker
+Part-DB can also installed via Docker. In that case you won't need to follow the following steps and the ones on the "Installation page". See https://github.com/Part-DB/Part-DB-docker for more informations.
+
  In order for Part-DB to run properly, the following criteria must be met:
  * Web server with at least 15MB of space (with footprint images at least 60MB)
  * **PHP >= 5.6.0** (less tested lower versions), we recommend php7 with [PDO](http://php.net/manual/de/book.pdo.php) incl.[MySQL Plugin](http://www.php.net/manual/de/ref.pdo-mysql.php) and [MBStrings](http://php.net/manual/de/book.mbstring.php|mbstring), furthermore the[Gettext](http://php.net/manual/de/book.gettext.php) extension is needed
