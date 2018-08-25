@@ -1,5 +1,10 @@
 # Anforderungen 
 
+### Installation via Docker
+Es ist möglich Part-DB via Docker/Docker-Compose zu installieren, dann müssen diese und die Schritte auf der "Installations"-Seite nicht befolgt werden. Für weitere Infos siehe https://github.com/Part-DB/Part-DB-docker (bisher nur auf Englisch verfügbar)
+
+***
+
 Damit Part-DB einwandfrei läuft, müssen folgende Kriterien erfüllt sein:
 
   * Webserver mit mindestens 20MB Platz (mit Footprint-Bilder mindestens 60MB)
