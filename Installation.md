@@ -31,7 +31,7 @@ Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des W
 **Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen oder gleich die [aktuellste Entwicklungsversion](https://github.com/jbtronics/Part-DB/archive/master.zip)!**
 ```bash
 wget -O part-db.tar.gz https://github.com/jbtronics/Part-DB/archive/master.tar.gz
-sudo tar -xzf master.tar.gz -C /var/www
+sudo tar -xzf part-db.tar.gz -C /var/www
 ```
 
 Hat man keinen direkten Zugriff (z.B. über SSH) auf den Server, muss man die Dateien per FTP auf den Server hochladen. Dazu lädt man das Archiv auf dem persönlichen Computer herunter, entpackt es und kopiert die entpackten Dateien dann per FTP-Client (z.B. FileZilla) auf den Server.
