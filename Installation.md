@@ -28,10 +28,10 @@ quit
 
 Dann lädt man Part-DB herunter und entpackt das Archiv in das Verzeichnis des Webservers (unter Linux häufig "/var/www/").
 
-**Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen oder gleich die [aktuellste Entwicklungsversion](https://github.com/jbtronics/Part-DB/archive/nextgen.zip)!**
+**Den Link zur aktuellsten Version bitte von der [Downloadseite](https://github.com/do9jhb/Part-DB/releases) holen oder gleich die [aktuellste Entwicklungsversion](https://github.com/jbtronics/Part-DB/archive/master.zip)!**
 ```bash
-wget -O part-db.tar.gz https://github.com/sandboxgangster/Part-DB/releases/download/v0.3.1/Part-DB_0.3.1.tar.gz
-sudo tar -xzf part-db.tar.gz -C /var/www
+wget -O part-db.tar.gz https://github.com/jbtronics/Part-DB/archive/master.tar.gz
+sudo tar -xzf master.tar.gz -C /var/www
 ```
 
 Hat man keinen direkten Zugriff (z.B. über SSH) auf den Server, muss man die Dateien per FTP auf den Server hochladen. Dazu lädt man das Archiv auf dem persönlichen Computer herunter, entpackt es und kopiert die entpackten Dateien dann per FTP-Client (z.B. FileZilla) auf den Server.
