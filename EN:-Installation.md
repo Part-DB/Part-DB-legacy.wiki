@@ -104,3 +104,5 @@ If you want to update an existing installation of Part-DB, you just have to unpa
 _For part DB prior to version 0.3.0, the "data" directory did not yet exist. Here you need to back up the file "config. php" and the directories "backup" (if used), "img" (if files have been uploaded) and "media" (if available)._
 
 **It is recommended to make a backup of the database and the "data" directory before each update. The developers of Part-DB assume no liability for damages caused by failed updates.**
+
+After the update you should check if the permission has the values you desire.
