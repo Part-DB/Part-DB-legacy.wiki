@@ -1,7 +1,22 @@
 # Screenshots
 
 ## Part-DB 0.5 (Bootstrap4)
-
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/startup.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/login.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/part_info.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/barcodes.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/categories.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/cerulean.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/darkly.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/edit_part.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/event_log.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/history_graph.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/history_table.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/materia.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/show_device_parts.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics_graph.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/system_config.png" width="720px">
 
 ## Part-DB 0.5-dev (Bootstrap3)
 <img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/homepage.png" width="720px">
