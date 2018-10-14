@@ -105,3 +105,5 @@ Möchte man eine bereits vorhandene Installation von Part-DB aktualisieren, muss
 _Bei Part-DB vor der Version 0.3.0 gab es das Verzeichnis "data" noch nicht. Hier müssen Sie die Datei "config.php" und die Verzeichnisse "backup" (falls es benutzt wurde), "img" (falls Dateien hochgeladen wurden) und "media" (falls vorhanden) sichern._
 
 **Es wird empfohlen, vor jedem Update eine Sicherung der Datenbank und vom Verzeichnis "data" zu erstellen. Die Entwickler von Part-DB übernehmen keinerlei Haftung für Schäden, die durch fehlgeschlagene Updates verursacht werden.**
+
+Nach dem Update sollte überprüft werden, ob die Berechtigungen noch korrekt sind.
