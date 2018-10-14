@@ -1,16 +1,19 @@
 # Screenshots
 
-## Part-DB 0.5
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/homepage.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/config.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/devices.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/edit_parts.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/label_generator.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/list_categories.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/login.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/part_details.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics.png" width="720px">
-<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5/statistics2.png" width="720px">
+## Part-DB 0.5 (Bootstrap4)
+
+
+## Part-DB 0.5-dev (Bootstrap3)
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/homepage.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/config.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/devices.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/edit_parts.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/label_generator.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/list_categories.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/login.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/part_details.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/statistics.png" width="720px">
+<img src="https://github.com/Part-DB/Part-DB/raw/gh-pages/screenshots/v0.5_old/statistics2.png" width="720px">
 
 ## Part-DB 0.4
 
