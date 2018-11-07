@@ -17,3 +17,15 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 ## Datenbank:
 * Unterstützung von weiteren Datenbanktypen, wie PostgreSQL oder SQLite
 
+## Bauteile:
+* Möglichkeit mehrerer Footprints, Lagerorte, Hersteller für Bauteile.
+
+## Datenstrukturen
+* Möglichkeit mehrere Strukturen auf einmal zu löschen
+
+## Währungssystem
+* Möglichkeit für mehrere Währungen
+* (Halb-)Automatisch Aktualisierung der Wechselkurse
+
+## Allgemein
+* Caching der Datenbankresults und der erzeugten Objekte -> Performance gewinn
