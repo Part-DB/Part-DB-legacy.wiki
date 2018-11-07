@@ -19,9 +19,17 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 
 ## Bauteile:
 * Möglichkeit mehrerer Footprints, Lagerorte, Hersteller für Bauteile.
+* Warnung wenn bereits ein Bauteil mit gleichem Namen in Kategorie existiert
+* Möglichkeit für einen eindeutigen Identifier einführen?
 
 ## Datenstrukturen
 * Möglichkeit mehrere Strukturen auf einmal zu löschen
+
+## Bestellungen
+* Überarbeitung des Bestellsystems
+
+## Baugruppen
+* Trennung zwischen Baugruppen und Projekten... Möglichkeit Projekte als Bauteile einlagern zu können.
 
 ## Währungssystem
 * Möglichkeit für mehrere Währungen
