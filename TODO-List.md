@@ -27,5 +27,10 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Möglichkeit für mehrere Währungen
 * (Halb-)Automatisch Aktualisierung der Wechselkurse
 
+## Updatesystem
+* Möglichkeit per Weboberfläche auf neue Version zu updaten -> git pull ??
+* Composer Abhängigkeiten aktualiserbar/herunterladbar machen...
+
 ## Allgemein
 * Caching der Datenbankresults und der erzeugten Objekte -> Performance gewinn
+* "Tip of the day" auf Startseite
