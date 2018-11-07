@@ -6,6 +6,7 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Möglichkeit der Selbstregistrierung
 * Möglichkeit Passwort per Mail zurückzusetzen -> Mail System
 * Hochladbare Avatarbilder für Benutzer
+* Einbindung in Authsysteme wie LDAP oder OpenID (Dann login mit Gmail, Microsoft-Account, etc. möglich)
 
 ## Import/Export System:
 * Kompletter Rewrite des Import Export systems in Objektorientierung
@@ -36,6 +37,9 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 ## Baugruppen
 * Trennung zwischen Baugruppen und Projekten... Möglichkeit Projekte als Bauteile einlagern zu können.
 
+## Bauteilelisten
+* Möglichkeit Bauteile aus Listen heraus bestellen zu können
+
 ## Währungssystem
 * Möglichkeit für mehrere Währungen
 * (Halb-)Automatisch Aktualisierung der Wechselkurse
@@ -44,6 +48,15 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Möglichkeit per Weboberfläche auf neue Version zu updaten -> git pull ??
 * Composer Abhängigkeiten aktualiserbar/herunterladbar machen...
 
+## Barcodes
+* QR-Codes für Barcodes
+
 ## Allgemein
 * Caching der Datenbankresults und der erzeugten Objekte -> Performance gewinn
 * "Tip of the day" auf Startseite
+* Verallgemeinerung von show_category_part, show_footprint_parts, etc. auf eine Seite.
+
+
+## API
+
+* API für Part-DB, um Mobilapps schreiben zu können
