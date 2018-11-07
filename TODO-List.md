@@ -59,6 +59,9 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Strenge Typisierung von Datentypen mit Fähigkeiten von PHP7
 * Thumbnails von Bildern in Bauteilelisten erstellen -> weniger Datenvolumen benötigt
 * Englische Strings als Basis in Source-Code benutzen
+* Möglichkeit Mails zu versenden -> Benachrichtigungen bei Bauteileänderungen, etc.
+* API für Plugins
+* Besseres Benachrichtigungssystem, für Fehler, Nachrichten, etc. (konfigurierbare Ziele, Email, Ausgabe, Log, Browser Notification, etc.)
 
 ## API
 
