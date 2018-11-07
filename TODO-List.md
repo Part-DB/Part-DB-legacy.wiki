@@ -2,7 +2,6 @@
 
 Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 
-
 ## Verbesserung: Benutzersystem:
 * Möglichkeit der Selbstregistrierung
 * Möglichkeit Passwort per Mail zurückzusetzen -> Mail System
@@ -16,6 +15,9 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 
 ## Datenbank:
 * Unterstützung von weiteren Datenbanktypen, wie PostgreSQL oder SQLite
+
+## Logging-System
+* Erzeugung von Rechnungen aus Bauteile Entnahmen.
 
 ## Bauteile:
 * Möglichkeit mehrerer Footprints, Lagerorte, Hersteller für Bauteile.
