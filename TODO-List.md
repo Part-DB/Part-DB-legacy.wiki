@@ -21,6 +21,9 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Möglichkeit mehrerer Footprints, Lagerorte, Hersteller für Bauteile.
 * Warnung wenn bereits ein Bauteil mit gleichem Namen in Kategorie existiert
 * Möglichkeit für einen eindeutigen Identifier einführen?
+* Möglichkeit gleiche Bauteile zusammenzuführen
+* Stichworte für Bauteile?
+* Unterstützung von richtigen Bauteileparametern -> parametrische Suche
 
 ## Datenstrukturen
 * Möglichkeit mehrere Strukturen auf einmal zu löschen
