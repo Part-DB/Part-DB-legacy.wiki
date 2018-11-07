@@ -16,6 +16,7 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 
 ## Datenbank:
 * Unterstützung von weiteren Datenbanktypen, wie PostgreSQL oder SQLite
+* Verbesserung des Update Systems
 
 ## Logging-System
 * Erzeugung von Rechnungen aus Bauteile Entnahmen.
@@ -55,7 +56,9 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Caching der Datenbankresults und der erzeugten Objekte -> Performance gewinn
 * "Tip of the day" auf Startseite
 * Verallgemeinerung von show_category_part, show_footprint_parts, etc. auf eine Seite.
-
+* Strenge Typisierung von Datentypen mit Fähigkeiten von PHP7
+* Thumbnails von Bildern in Bauteilelisten erstellen -> weniger Datenvolumen benötigt
+* Englische Strings als Basis in Source-Code benutzen
 
 ## API
 
