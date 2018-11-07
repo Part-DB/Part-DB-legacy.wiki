@@ -28,6 +28,7 @@ Hier sollen Funktionen gesammelt werden, die wünschenswert für Part-DB wären
 * Möglichkeit gleiche Bauteile zusammenzuführen
 * Stichworte für Bauteile?
 * Unterstützung von richtigen Bauteileparametern -> parametrische Suche
+* Möglichkeit Daten von OctoPart abzufragen
 
 ## Datenstrukturen
 * Möglichkeit mehrere Strukturen auf einmal zu löschen
