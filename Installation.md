@@ -65,6 +65,10 @@ Hat man keinen direkten Zugriff auf das Dateisystem des Servers, können die Rec
 
 **Bei manchen Hostern kann man jedoch über ein Webinterface des Hosters den Besitzer der (per FTP hochgeladenen) Dateien ändern. Dies ist die bessere/sicherere Variante als die Anpassung der Dateirechte und sollte deshalb bevorzugt werden!**
 
+### SELinux Berechtigung setzen
+Ist auf dem System SELinux aktiv (kann mit `sestatus` abgefragt werden), muss der Schreibzugriff noch zusätzlich auf das Part-DB Verzeichnis gewehrt werden. Dies lässt sich mit folgendem Befehl erreichen:
+`chcon -R -t httpd_sys_content_rw_t /var/www/part-db` (Dateipfad muss entsprechend angepasst werden)
+
 ## Installation der Abhängkeiten
 ### Auf Systemen mit Konsolenzugriff
 Part-DB verwendet [Composer](https://getcomposer.org/) zur Abhängigkeitsverwaltung, was bedeutet, dass die meisten benötigten Bibliotheken nicht Teil des Part-DB Repositories ist, sondern erst nachgeladen werden müssen:
