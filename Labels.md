@@ -4,7 +4,7 @@ Für Bauteile können Beschriftungslabels (wenn gewünscht mit Barcodes) erzeugt
 
 ## Benutzerdefinierter Text
 
-Es lassen sich die standardmäßigen HTML-Tags wie z.B. <b> für fetten oder <i> für kursiven Text benutzen.
+Es lassen sich die standardmäßigen HTML-Tags wie z.B. `<b>Text</b>` für **fetten** oder `<i>Text</i>` für *kursiven* Text benutzen.
 
 Für benutzerdefinierte Texte können verschiedene Platzhalter verwendet werden (Dabei muss beachtet werden, dass der Text zwischen den Prozentzeichen immer großgeschrieben werden muss):
 
