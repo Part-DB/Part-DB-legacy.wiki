@@ -66,6 +66,10 @@ If you do not have direct access to the server's file system, you can set the pe
 
 **However, some hosters allow you to change the owner of the files (uploaded via FTP) via a web interface of the hoster. This is the safer version than the file permissions and should therefore be preferred!**
 
+### Set SELinux Permission
+If SELinux is active on the system (this can be checked with `sestatus`), then you have to allow write access to the Part-DB folder separately, this can be done with the following command:
+`chcon -R -t httpd_sys_content_rw_t /var/www/part-db`
+
 
 ## Installation of the dependencies
 ### On systems with console access
