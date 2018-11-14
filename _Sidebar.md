@@ -7,6 +7,7 @@
 * [[Tips and tricks | EN: Tips and tricks]]
 * [[Reset Password | EN: Reset Password]]
 * [[Screenshots]]
+* [[Labels | EN: Labels]]
 
 # Deutsch
 ## Für alle
