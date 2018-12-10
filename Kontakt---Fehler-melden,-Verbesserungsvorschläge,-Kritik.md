@@ -12,12 +12,12 @@ Dann finden Sie hier die entsprechenden Anlaufstellen.
 
 Part-DB wird mit [Git](https://de.wikipedia.org/wiki/Git) verwaltet. Das Repository liegt auf [GitHub](https://github.com/jbtronics/Part-DB). Dort gibt es auch eine [TODO-Liste](https://github.com/jbtronics/Part-DB/issues), wo Fehler gemeldet werden können ("Issues").
 
-Sie können die TODO-Liste nutzen, um Fehler zu melden und Verbesserungsvorschläge zu äussern. Bitte prüfen Sie aber jeweils zuerst, ob nicht schon ein entsprechender Eintrag existiert. Bei Unsicherheit dürfen Sie aber Ihr Anliegen gerne auch in der [Diskussion](https://www.mikrocontroller.net/topic/305023) äußern, die Entwickler übernehmen es dann in die TODO-Liste falls nötig.
+Sie können die TODO-Liste nutzen, um Fehler zu melden und Verbesserungsvorschläge zu äussern. Bitte prüfen Sie aber jeweils zuerst, ob nicht schon ein entsprechender Eintrag existiert. Bei Unsicherheit dürfen Sie aber Ihr Anliegen gerne auch in der [Diskussion](https://www.mikrocontroller.net/topic/461256) äußern, die Entwickler übernehmen es dann in die TODO-Liste falls nötig.
 
 Die [Downloads](https://github.com/jbtronics/Part-DB/releases|Downloads) befinden sich ebenfalls auf GitHub.
 ## Diskussion: Mikrocontroller.net ##
 
-In [diesem Thread](https://www.mikrocontroller.net/topic/305023) auf [Mikrocontroller.net](https://www.mikrocontroller.net) wird über die Part-DB diskutiert. Hier sind auch die Entwickler erreichbar. Fragen, Feedback usw. werden hier gerne entgegengenommen.
+In [diesem Thread](https://www.mikrocontroller.net/topic/461256) auf [Mikrocontroller.net](https://www.mikrocontroller.net) wird über die Part-DB diskutiert. Hier sind auch die Entwickler erreichbar. Fragen, Feedback usw. werden hier gerne entgegengenommen.
 
 ## Online-Demos ##
 
