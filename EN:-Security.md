@@ -4,7 +4,7 @@
 
 Since Part-DB is installed on a Web server, anyone who can reach the Web server has access to your Part-DB. You can run Part-DB on your own private (internet-shielded or sufficiently secure) network. By default, all devices connected to the network will then have access to Part-DB. You can also install Part-DB on a public web server, so that even anyone with Internet access has access to Part-DB!
 
-In order to protect Part-DB from unauthorized access, you should protect the directory with a password. It is best to do this on the server side with. htaccess. You can find instructions on how to do this here: [[http://www.grammiweb.de/anleitungen/ka_htaccess. shtml]]
+In order to protect Part-DB from unauthorized access, you should protect the directory with a password. It is best to do this on the server side with. htaccess. You can find instructions on how to do this here: [[http://www.grammiweb.de/anleitungen/ka_htaccess.shtml]]
 
 # Administrator password
 
