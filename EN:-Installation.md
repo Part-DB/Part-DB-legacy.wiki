@@ -62,7 +62,7 @@ find part-db/data -type f -print0 | sudo xargs -0 chmod 644
 If you do not have direct access to the server's file system, you can set the permissions with an FTP client.
 
 
-**If you upload the files to the server via FTP, the owner of the files is often an FTP user, not the Apache user. In this case, the rights for "data" 775 or 664, or possibly. even 777 or 666, so that Apache also gets write permissions in this directory!**
+**If you upload the files to the server via FTP, the owner of the files is often an FTP user, not the Apache user. In this case, the rights for "data" 775 or 664, or possibly. even 777 or 666, so that Apache also gets write permissions in this directory! In this case, you also have to create a folder `templates_c`in the Part-DB root folder, and give it the same rights, so Part-DB can write its template cache.**
 
 **However, some hosters allow you to change the owner of the files (uploaded via FTP) via a web interface of the hoster. This is the safer version than the file permissions and should therefore be preferred!**
 
