@@ -75,7 +75,7 @@ If SELinux is active on the system (this can be checked with `sestatus`), then y
 ### On systems with console access
 Part-DB uses[Composer](https://getcomposer.org/) for dependency management, which means that most of the required libraries are not part of the Part-DB repository, but need to be downloaded first:
 
-**To do this, the command `php composer.phar install -o`** (-o option should be omitted if the installation is used to further develop the code) **must be executed in the main directory of Part-DB.
+**To do this, the command `php composer.phar install -o --no-dev`**(-o option should be omitted if the installation is used to further develop the code)** must be executed in the main directory of Part-DB.
 The command loads the required libraries automatically from the Internet in the correct version and sets them up.
 
 ### On systems without console access
